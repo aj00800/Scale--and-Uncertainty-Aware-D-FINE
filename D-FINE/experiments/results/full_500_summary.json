@@ -1,0 +1,30 @@
+{
+  "n_images": 500,
+  "before_vanilla": {
+    "AP": 45.13,
+    "AP50": 63.39,
+    "AP75": 47.82,
+    "AP_small": 26.18,
+    "AP_medium": 48.53,
+    "AP_large": 68.93,
+    "AR1": 36.13,
+    "AR10": 59.7,
+    "AR100": 65.76,
+    "avg_layers": 3.0,
+    "ms_decoder": 95.1
+  },
+  "after_ext2_ext3": {
+    "AP": 43.11,
+    "AP50": 58.87,
+    "AP75": 46.22,
+    "AP_small": 26.66,
+    "AP_medium": 47.88,
+    "AP_large": 68.85,
+    "AR1": 35.9,
+    "AR10": 59.46,
+    "AR100": 65.81,
+    "avg_layers": 2.402,
+    "ms_decoder": 83.3,
+    "early_exit_pct": 34.8
+  }
+}

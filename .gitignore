@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+*.log
+~$*.pptx
+~$*.docx
+~$*.pdf
+D-FINE/experiments/_tmp_*/
+D-FINE/experiments/data/
